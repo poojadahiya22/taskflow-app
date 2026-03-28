@@ -4,7 +4,7 @@
 
 
 
-![TaskFlow Preview](./preview.png)
+![TaskFlow Preview](./preview.jpg)
 
 
 
